@@ -1,0 +1,2 @@
+# yonheybot_openarm_teleoperators
+openarm实时遥操以及主从遥操采集lerobot数据集，供后续训练

@@ -1,4 +1,6 @@
-# lerobot_openarm 使用说明
+# yonheybot_openarm_teleoperators
+openarm 实时遥操作以及主从遥操作采集 LeRobot 数据集，供后续训练和部署使用。
+
 
 本项目用于把 OpenArm 双臂机械臂接入 Hugging Face LeRobot 生态。代码中实现了 LeRobot 的 `Robot` 和 `Teleoperator` 接口，可以完成实时遥操作、数据采集、LeRobot 数据集生成，以及后续策略训练。
 
